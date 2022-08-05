@@ -1,0 +1,1 @@
+https://github.com/CaioQuirinoMedeiros/react-native-mask-input#usemaskedinputpropsprops
