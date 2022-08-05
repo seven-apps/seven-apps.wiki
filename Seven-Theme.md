@@ -16,6 +16,7 @@ https://chakra-ui.com/docs/styled-system/theme
 
 ### size
 | alias | value |
+|-------|-------|
 |  xs| 4|
 |  sm| 8|
 |  md| 12|
