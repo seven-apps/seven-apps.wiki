@@ -1,3 +1,56 @@
+## Config Theme
+
+```js
+import {
+  configTheme,
+  withSevenTheme,
+} from '@sevenapps/theme'
+
+import {
+  Box,
+  Text,
+} from '@sevenapps/ui'
+
+configTheme(withSevenTheme({}))
+
+const App = () => {
+  return (
+    <Box>
+      <Text>Hello World!</Text>
+    </Box>
+  )
+}
+```
+Para adicionar um customTheme basta passar um objeto com as configurações
+
+
+```js
+const custonTheme = {
+  color: {
+    primary: '#435908'
+  },
+  size: {
+    small: 5,
+  },
+  componets: {
+    Box: {
+      config: {},
+      baseStyle: {},
+      variants:{}
+    }
+  }
+};
+
+configTheme(withSevenTheme(custonTheme))
+
+// ou 
+
+configTheme(custonTheme)
+```
+____
+
+## 🤖 Todas cores e alias so funcionam com o `withSevenTheme`
+
 ### Colors
 https://chakra-ui.com/docs/styled-system/theme
 
