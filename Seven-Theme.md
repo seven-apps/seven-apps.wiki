@@ -1,6 +1,8 @@
 ## Config Theme
 
 ```js
+// ./src/app.js
+
 import {
   configTheme,
   withSevenTheme,
